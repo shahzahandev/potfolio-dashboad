@@ -11,7 +11,7 @@ function App() {
     try {
       setLoading(true);
 
-      const response = await fetch("http://localhost:5000/api/client/allClient");
+      const response = await fetch("https://protfoliodata-2.onrender.com/api/client/allClient");
       const result = await response.json();
 
       if (result.success) {
